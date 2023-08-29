@@ -26,6 +26,10 @@ Copy the PostgreSQL JDBC jar file to `dblib/lib/postgresql.jar`
 Copy libcobj.jar, which is the runtime library of opensource COBOL 4J, to `dblibj/lib/libcobj.jar`.
 After you complete the installation procedure described in [Installation guides of opensource COBOL 4J](https://github.com/opensourcecobol/opensourcecobol4j/wiki), you can find libcobj.jar in `/usr/lib/opensourcecobol4j/`.
 
+### sbt
+
+See [the official Installation guide](https://www.scala-sbt.org/1.x/docs/Installing-sbt-on-Linux.html).
+
 ## Install Open COBOL ESQL 4J
 
 Run the following commands.
