@@ -10,3 +10,15 @@ Here, the way to compile and run sample programs in `sample/` is provided.
 ocesql INSERTTBL.cbl INSERTTBL.cob
 ocesql FETCHTBL.cob FETCHTBL.cob
 ```
+
+4. Compile generated COBOL programs with opensource COBOL 4J.
+
+```sh
+cobj INSRTTBL.cob FETCHTBL.cob
+```
+
+5. Execute programs
+```sh
+java INSERTTBL
+java FETCHTBL
+```
