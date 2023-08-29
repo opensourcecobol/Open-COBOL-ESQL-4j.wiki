@@ -1,4 +1,4 @@
-Detailed usage manuals is under construction.
+Detailed usage manuals are under construction.
 
 Here, the way to compile and run sample programs in `sample/` is provided.
 
